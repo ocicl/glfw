@@ -5,7 +5,7 @@ OpenGL context management library
 
 |---------+---------------------------------------------|
 | source  | git:https://codeberg.org/shirakumo/glfw.git |
-| commit  | eb8d121                                     |
+| commit  | 758f1aa                                     |
 | systems | glfw                                        |
 |---------+---------------------------------------------|
  
